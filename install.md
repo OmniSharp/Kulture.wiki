@@ -1,0 +1,1 @@
+See the [readme](https://github.com/ligershark/Kulture/blob/master/README.md) which has all the details.

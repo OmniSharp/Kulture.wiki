@@ -6,6 +6,6 @@
 
 ## Meetings
 * [[Meeting - 2014.08.03|meeting-2014.08.03]]
-* [[Meeting - 2014.09.03]meeting-2014.09.03]
+* [[Meeting - 2014.09.03]meeting-2014.09.03]]
 * [[Meeting - 2014.09.15|meeting-2014.09.15]]
 * [[Meeting - 2014.10.13|meeting-2014.10.13]]

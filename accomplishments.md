@@ -75,3 +75,4 @@ This page is intended to keep track of OSS efforts related to Kulture.
 * Nancy generators added to asp.net yeoman generators
 * Update Nancy templates to use ```aspnet50```
 * Update to remove ```kpm restore```
+* Update to ```beta1```

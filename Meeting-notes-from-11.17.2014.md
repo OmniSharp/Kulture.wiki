@@ -1,6 +1,7 @@
 On 11/12 we unveiled [OmniSharp](http://omnisharp.net) with a good amount of success. On Saturday I gathered some numbers and I've summarized them below.
 
  - 6100 downloads overall
+ - 29,000 page views on launch day
  - 735 combined github stargazers across all projects
  - 86 unique contributors thus far
 

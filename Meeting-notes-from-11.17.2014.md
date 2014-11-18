@@ -1,5 +1,3 @@
-# Meeting notes from 11.17.2014
-
 On 11/12 we unveiled [OmniSharp](http://omnisharp.net) with a good amount of success. On Saturday I gathered some numbers and I've summarized them below.
 
  - 6100 downloads overall

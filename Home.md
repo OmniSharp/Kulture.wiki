@@ -5,7 +5,9 @@
 * [[Accomplishments (across projects)|accomplishments]]
 
 ## Meetings
-* [[Meeting - 2014.08.03|meeting-2014.08.03]]
-* [[Meeting - 2014.09.03|meeting-2014.09.03]]
-* [[Meeting - 2014.09.15|meeting-2014.09.15]]
+* [[Meeting 2014.11.17|meeting-2014.11.17]]
 * [[Meeting - 2014.10.13|meeting-2014.10.13]]
+* [[Meeting - 2014.09.15|meeting-2014.09.15]]
+* [[Meeting - 2014.09.03|meeting-2014.09.03]]
+* [[Meeting - 2014.08.03|meeting-2014.08.03]]
+

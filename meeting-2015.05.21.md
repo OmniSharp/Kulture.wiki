@@ -1,0 +1,24 @@
+ - Dustin Campbell has a new role in Microsoft. In this new role he will be following up on OmniSharp asks and making sure we have everything that is needed to enable success w/ OmniSharp.
+ - It would be helpful to have a shared backlog that everyone can view
+ - Erich: do we want sprints or milestones so that we can align properly?
+  - OmniSharp team is working in off hours so they cannot commit to any "sprints" but high level goals should be a discussed
+ - What's needed for Roslyn support across the board?
+  - Lack of completions
+  - Lack of code actions (i.e. remove unused usings)
+ - What specific code actions are we using today that are needed? We are using a bunch of NRefectory6 code actions.
+  - Lack of refactoring's
+  - Currently OmniSharp is using reflection to get access to internal APIs. It would be better to have classes that are public. Dustin will analyze and figure out what is needed here
+  - https://github.com/OmniSharp/omnisharp-roslyn/issues/78
+ - What's needed for CoreCLR support
+  - Nrefactory6/scriptcs do not work on CoreCLR
+  - MSBuild support, hopefully this will be enabled by MSBuild team on CoreCLR but not sure
+ - Jason has asked for MSBuild NuGet packages but there was no answer to that. TODO: get the link from Jason it's in github. Reading/Writing to the msbuild files
+ - What's the long term plan for debugging?
+  - Chris states that he thinks that language service & debugging should not necessarily be in the same component
+  - OmniSharp team doesn't care if it's "inside" of OmniSharp but available open source so that it can be included in the experience
+  - Chris has not yet figured out the story here, but he is looking into it.
+ - Dustin, we should think about what is the "right C# editing experience" and making sure that we support that across all editors
+  - i.e. completion should not be case sensitive
+ - How to coordinate these meetings?
+  - We should define high level (6 months+) goals and see how we can align to that
+  - Let's keep communicating on github/jabbr and then go from there, no need for specific meetings on a regular a cadence yet

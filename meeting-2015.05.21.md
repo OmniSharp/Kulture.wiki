@@ -12,7 +12,7 @@
  - What's needed for CoreCLR support
   - Nrefactory6/scriptcs do not work on CoreCLR
   - MSBuild support, hopefully this will be enabled by MSBuild team on CoreCLR but not sure
- - Jason has asked for MSBuild NuGet packages but there was no answer to that. TODO: get the link from Jason it's in github. Reading/Writing to the msbuild files
+ - Jason has asked for MSBuild NuGet packages but there was no answer to that. https://github.com/Microsoft/msbuild/issues/45 (looks like it's happening now). Reading/Writing to the msbuild files
  - What's the long term plan for debugging?
   - Chris states that he thinks that language service & debugging should not necessarily be in the same component
   - OmniSharp team doesn't care if it's "inside" of OmniSharp but available open source so that it can be included in the experience
